@@ -1,0 +1,986 @@
+{
+ "updated": "2026-12-26T16:30:00Z",
+ "places": [
+  {
+   "c": "eat",
+   "n": "Tengósok Kikötője",
+   "p": "Balatonakarattya",
+   "fav": true,
+   "t": [
+    "home"
+   ],
+   "x": [
+    "Halleves, szarvasgulyás és házi tészta.",
+    "Fish soup, venison goulash and homemade pasta.",
+    "Fischsuppe, Hirschgulasch und hausgemachte Pasta."
+   ],
+   "w": [
+    "Szerdán zárva. Nyitvatartás és asztalfoglalás: +36 20 422 2455",
+    "Closed on Wednesdays. Hours and bookings: +36 20 422 2455",
+    "Mittwochs geschlossen. Öffnungszeiten und Reservierung: +36 20 422 2455"
+   ],
+   "k": "etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend hal fish fisch teszta pasta nudel gulyas gulasch"
+  },
+  {
+   "c": "eat",
+   "n": "Pörc Bisztró és Delikát",
+   "p": "Balatonkenese",
+   "fav": true,
+   "t": [
+    "dog"
+   ],
+   "x": [
+    "Húsbolt és bisztró egyben, egy csaknem 150 éves hentesmúltú családtól. Sonka, kolbász, sajt és bor elvitelre is.",
+    "A butcher’s deli and a bistro in one, run by a family with almost 150 years in the trade. Ham, sausage, cheese and wine to take home too.",
+    "Feinkost-Metzgerei und Bistro in einem, geführt von einer Familie mit fast 150 Jahren Tradition. Schinken, Wurst, Käse und Wein auch zum Mitnehmen."
+   ],
+   "w": [
+    "Bisztró: csütörtöktől vasárnapig. Bolt: minden nap. Telefon: +36 70 597 1882",
+    "Bistro: Thursday to Sunday. Shop: daily. Phone: +36 70 597 1882",
+    "Bistro: Donnerstag bis Sonntag. Laden: täglich. Telefon: +36 70 597 1882"
+   ],
+   "d": [
+    "szívesen látják.",
+    "welcome.",
+    "willkommen."
+   ],
+   "k": "etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend hus sonka kolbasz sajt bor meat ham sausage cheese wine fleisch schinken wurst kase wein bolt"
+  },
+  {
+   "c": "eat",
+   "n": "Szó ami Szó",
+   "p": "Balatonkenese",
+   "fav": true,
+   "t": [
+    "kid"
+   ],
+   "x": [
+    "Kézműves pékség és cukrászda, vajas croissant-nal és reggelivel.",
+    "Artisan bakery and pastry shop with butter croissants and breakfast.",
+    "Handwerksbäckerei und Konditorei mit Buttercroissants und Frühstück."
+   ],
+   "w": [
+    "Minden nap 8–18.",
+    "Daily 8:00–18:00.",
+    "Täglich 8–18 Uhr."
+   ],
+   "k": "reggeli reggeliz breakfast fruhstuck kave kavez coffee kaffee cafe pekseg bakery backerei cukraszda sutemeny cake kuchen kenyer bread brot croissant edesseg"
+  },
+  {
+   "c": "eat",
+   "n": "The Rusty Coffee Box",
+   "p": "Balatonakarattya",
+   "m": "Kisfaludy sétány",
+   "u": "therustycoffee.com",
+   "t": [
+    "home",
+    "dog"
+   ],
+   "x": [
+    "Kávé, matcha és croissant a magasparti sétányon.",
+    "Coffee, matcha and croissants on the high shore promenade.",
+    "Kaffee, Matcha und Croissants an der Promenade am Hochufer."
+   ],
+   "w": [
+    "Hétfő, csütörtök, péntek 9–16, hétvégén 9–18. Kedden és szerdán zárva.",
+    "Mon, Thu, Fri 9:00–16:00, weekends 9:00–18:00. Closed Tuesday and Wednesday.",
+    "Mo, Do, Fr 9–16 Uhr, Wochenende 9–18 Uhr. Dienstag und Mittwoch geschlossen."
+   ],
+   "d": [
+    "szívesen látják.",
+    "welcome.",
+    "willkommen."
+   ],
+   "k": "kave kavez coffee kaffee cafe reggeli reggeliz breakfast fruhstuck croissant"
+  },
+  {
+   "c": "eat",
+   "n": "Vadkacsa Étterem",
+   "p": "Balatonkenese",
+   "u": "vadkacsaetterem.hu",
+   "t": [],
+   "x": [
+    "Kacsarillette és szürkeharcsás kenesei halászlé, a Vak Bottyán strandnál.",
+    "Duck rillettes and local catfish soup, next to Vak Bottyán beach.",
+    "Entenrillettes und Welssuppe nach Keneseer Art, direkt am Vak-Bottyán-Strand."
+   ],
+   "w": [
+    "Télen péntektől vasárnapig.",
+    "In winter Friday to Sunday.",
+    "Im Winter Freitag bis Sonntag."
+   ],
+   "k": "etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend hal halaszle fish fisch kacsa duck ente"
+  },
+  {
+   "c": "eat",
+   "n": "Kikötő Étterem",
+   "p": "Balatonalmádi",
+   "u": "ayc.hu",
+   "t": [],
+   "x": [
+    "Elegáns hely közvetlenül a vízparton, a jachtklubnál. Reggelire is jó.",
+    "An elegant spot right on the water at the yacht club. Good for breakfast too.",
+    "Elegantes Lokal direkt am Wasser beim Yachtclub. Auch zum Frühstück."
+   ],
+   "w": [
+    "Csütörtök 12–21, péntek–szombat 8–22, vasárnap 8–21.",
+    "Thu 12:00–21:00, Fri–Sat 8:00–22:00, Sun 8:00–21:00.",
+    "Do 12–21 Uhr, Fr–Sa 8–22 Uhr, So 8–21 Uhr."
+   ],
+   "k": "etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend reggeli reggeliz breakfast fruhstuck vizpart romantikus romantic romantisch panorama"
+  },
+  {
+   "c": "eat",
+   "n": "Mala Garden",
+   "p": "Siófok",
+   "u": "malagarden.hu",
+   "t": [],
+   "x": [
+    "Távol-keleti és mediterrán konyha, kilátással a Balatonra.",
+    "Far Eastern and Mediterranean food with a view of the lake.",
+    "Fernöstliche und mediterrane Küche mit Blick auf den Balaton."
+   ],
+   "w": [
+    "Minden nap 11.30–22.",
+    "Daily 11:30–22:00.",
+    "Täglich 11.30–22 Uhr."
+   ],
+   "k": "etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend azsiai asian asiatisch thai panorama romantikus romantic romantisch"
+  },
+  {
+   "c": "eat",
+   "n": "Petrányi",
+   "p": "Csopak",
+   "u": "petranyipince.hu",
+   "m": "Petrányi Pince",
+   "t": [
+    "dog"
+   ],
+   "x": [
+    "Borászat és étterem, Michelin-ajánlással és széles balatoni panorámával.",
+    "Winery and restaurant recommended by Michelin, with a wide view of the lake.",
+    "Weingut und Restaurant mit Michelin-Empfehlung und weitem Blick über den See."
+   ],
+   "w": [
+    "A nyitva tartó napok a honlapjukon vannak.",
+    "See their website for opening days.",
+    "Öffnungstage auf der Website."
+   ],
+   "d": [
+    "pórázon bevihető.",
+    "welcome on a lead.",
+    "an der Leine erlaubt."
+   ],
+   "k": "etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend bor boraszat pince wine winery wein weingut michelin gourmet panorama romantikus romantic romantisch"
+  },
+  {
+   "c": "eat",
+   "n": "Bistro Sparhelt",
+   "p": "Balatonfüred",
+   "u": "sparheltbistro.hu",
+   "t": [
+    "dog"
+   ],
+   "x": [
+    "Mai magyar konyha, Michelin Bib Gourmand 2026 minősítéssel.",
+    "Modern Hungarian cooking with a Michelin Bib Gourmand for 2026.",
+    "Moderne ungarische Küche mit Michelin Bib Gourmand 2026."
+   ],
+   "w": [
+    "Szerda–vasárnap 11.30–17 és 18–21.30.",
+    "Wed–Sun 11:30–17:00 and 18:00–21:30.",
+    "Mi–So 11.30–17 und 18–21.30 Uhr."
+   ],
+   "d": [
+    "bevihető.",
+    "welcome.",
+    "erlaubt."
+   ],
+   "k": "etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend michelin gourmet magyar hungarian ungarisch"
+  },
+  {
+   "c": "water",
+   "n": "Bercsényi strand",
+   "p": "Balatonakarattya",
+   "u": "balatonakarattya.hu",
+   "t": [
+    "home",
+    "kid"
+   ],
+   "x": [
+    "Három játszótér, felfújható vízi park, büfék, lábtengó. Szekrény és napozóágy bérelhető.",
+    "Three playgrounds, an inflatable water park, snack bars and foot tennis. Lockers and sun loungers for hire.",
+    "Drei Spielplätze, aufblasbarer Wasserpark, Imbisse und Fußballtennis. Schließfächer und Liegen zu mieten."
+   ],
+   "w": [
+    "Szezonban 8–19.",
+    "In season 8:00–19:00.",
+    "In der Saison 8–19 Uhr."
+   ],
+   "d": [
+    "nem vihető be.",
+    "not allowed.",
+    "nicht erlaubt."
+   ],
+   "k": "strand beach baden furod furdes usz swim schwimm jatszoter playground spielplatz"
+  },
+  {
+   "c": "water",
+   "n": "Lidó strand",
+   "p": "Balatonakarattya",
+   "m": "Lidó strand",
+   "u": "balatonakarattya.hu",
+   "t": [
+    "home",
+    "kid"
+   ],
+   "x": [
+    "Játszótér, akadálymentes vizesblokk, büfé, SUP- és napozóágy-bérlés. A Kisfaludy sétányról lépcső vezet le.",
+    "Playground, accessible washrooms, snack bar, SUP and sunbed hire. Stairs lead down from the Kisfaludy promenade.",
+    "Spielplatz, barrierefreie Sanitäranlagen, Imbiss, SUP- und Liegenverleih. Eine Treppe führt von der Kisfaludy-Promenade hinunter."
+   ],
+   "w": [
+    "Szezonban 8–19.",
+    "In season 8:00–19:00.",
+    "In der Saison 8–19 Uhr."
+   ],
+   "d": [
+    "nem vihető be.",
+    "not allowed.",
+    "nicht erlaubt."
+   ],
+   "k": "strand beach baden furod furdes usz swim schwimm sup jatszoter playground spielplatz akadalymentes accessible barrierefrei"
+  },
+  {
+   "c": "water",
+   "n": "Gumirádli szabadstrand",
+   "p": "Balatonakarattya",
+   "t": [
+    "home"
+   ],
+   "x": [
+    "Akarattya ingyenes strandja.",
+    "Akarattya’s free public beach.",
+    "Der kostenlose Strand von Akarattya."
+   ],
+   "d": [
+    "nem vihető be.",
+    "not allowed.",
+    "nicht erlaubt."
+   ],
+   "k": "strand beach baden furod furdes usz swim schwimm ingyen free kostenlos gratis"
+  },
+  {
+   "c": "water",
+   "n": "Balaton Uszoda",
+   "p": "Balatonfűzfő",
+   "t": [
+    "rain",
+    "kid"
+   ],
+   "x": [
+    "Fedett uszoda szaunával. Úszósapka kötelező, a helyszínen kölcsönözhető.",
+    "Indoor pool with a sauna. Swimming caps are required and can be borrowed there.",
+    "Hallenbad mit Sauna. Badekappe ist Pflicht und kann ausgeliehen werden."
+   ],
+   "w": [
+    "Egész évben. Edzések miatt változhat, hívja előbb: +36 88 598 250",
+    "All year. Training can change the hours, so call first: +36 88 598 250",
+    "Ganzjährig. Wegen Trainings bitte vorher anrufen: +36 88 598 250"
+   ],
+   "k": "uszoda usz swim pool schwimm hallenbad szauna sauna fedett indoor"
+  },
+  {
+   "c": "water",
+   "n": "Kenese Bay Garden wellness",
+   "p": "Balatonkenese",
+   "m": "Kenese Bay Garden Resort",
+   "u": "kenese.accenthotels.com/hu/szolgaltatasok/wellness",
+   "t": [
+    "rain",
+    "kid"
+   ],
+   "x": [
+    "Szállodai wellness balatoni panorámával: beltéri medence, gyerekmedence, finn szauna, infra- és gőzkabin. Napijeggyel külső vendégeket is fogadnak, ha van hely.",
+    "Hotel spa with a view of the lake: indoor pool, children’s pool, Finnish sauna, infrared and steam cabins. Day tickets for non-residents when there is space.",
+    "Hotel-Wellness mit Seeblick: Innenbecken, Kinderbecken, finnische Sauna, Infrarot- und Dampfkabine. Tageskarten für externe Gäste, wenn Platz ist."
+   ],
+   "w": [
+    "Naponta 8–20. Külső vendégeknek vasárnaptól csütörtökig, iskolai szünetben és kiemelt időszakban nem. Egyeztessen előre a szállodával.",
+    "Daily 8:00–20:00. Non-residents Sunday to Thursday only, not in Hungarian school holidays or peak periods. Arrange it with the hotel first.",
+    "Täglich 8–20 Uhr. Externe Gäste nur Sonntag bis Donnerstag, nicht in den ungarischen Schulferien und in Spitzenzeiten. Bitte vorher mit dem Hotel absprechen."
+   ],
+   "k": "wellness spa szauna sauna gozkabin steam dampf infra medence pool usz swim schwimm masszazs massage szalloda hotel fedett indoor"
+  },
+  {
+   "c": "water",
+   "n": "Veszprém Sportuszoda",
+   "p": "Veszprém",
+   "u": "nsu.hu/letesitmeny/veszprem-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/",
+   "t": [
+    "rain",
+    "kid"
+   ],
+   "x": [
+    "Úszáshoz és pihenéshez is jó: 50 és 25 méteres medence, gyerekmedence és pezsgőmedence, az emeleten szaunákkal és gőzkabinnal.",
+    "Good for swimming and for relaxing: 50 and 25-metre pools, a children’s pool and a jacuzzi, with saunas and a steam cabin upstairs.",
+    "Gut zum Schwimmen und zum Entspannen: 50- und 25-Meter-Becken, Kinderbecken und Whirlpool, im Obergeschoss Saunen und Dampfkabine."
+   ],
+   "w": [
+    "Minden nap 6–20.30, a medencéket 20 óráig lehet használni. Verseny miatt változhat, hívja előbb: +36 30 119 7453",
+    "Daily 6:00–20:30, pools close at 20:00. Competitions can change the hours, so call first: +36 30 119 7453",
+    "Täglich 6–20.30 Uhr, Becken bis 20 Uhr. Wegen Wettkämpfen bitte vorher anrufen: +36 30 119 7453"
+   ],
+   "k": "uszoda usz swim pool schwimm hallenbad szauna sauna wellness gozkabin steam dampf jacuzzi pezsgomedence whirlpool fedett indoor"
+  },
+  {
+   "c": "water",
+   "n": "Balatonfüredi Városi Uszoda",
+   "p": "Balatonfüred",
+   "m": "Városi Uszoda",
+   "u": "balatonkozpont.hu",
+   "t": [
+    "rain",
+    "kid"
+   ],
+   "x": [
+    "Úszómedence és 30 fokos tanmedence, mellettük wellnessrészleg jakuzzival, gőzkabinnal, finn és infraszaunával. A wellness külön díjas.",
+    "A swimming pool and a 30 °C teaching pool, plus a wellness area with a jacuzzi, steam cabin, Finnish and infrared saunas. Wellness costs extra.",
+    "Schwimmbecken und 30 °C warmes Lehrbecken, dazu ein Wellnessbereich mit Whirlpool, Dampfkabine, finnischer Sauna und Infrarotsauna. Wellness kostet extra."
+   ],
+   "w": [
+    "Hétfőtől szombatig 6, vasárnap 8 órától. A zárásról érdeklődjön: +36 30 960 1929",
+    "Monday to Saturday from 6:00, Sunday from 8:00. Ask about closing time: +36 30 960 1929",
+    "Montag bis Samstag ab 6, Sonntag ab 8 Uhr. Schließzeit bitte erfragen: +36 30 960 1929"
+   ],
+   "k": "uszoda usz swim pool schwimm hallenbad szauna sauna wellness gozkabin steam dampf jakuzzi jacuzzi whirlpool fedett indoor"
+  },
+  {
+   "c": "walk",
+   "n": "Magaspart, Kisfaludy sétány",
+   "p": "Balatonakarattya",
+   "m": "Kisfaludy sétány",
+   "t": [
+    "home",
+    "dog",
+    "kid"
+   ],
+   "x": [
+    "A Balaton keleti medencéjének egyik legszebb természetes kilátópontja. Naplementéhez is jó, mellette a Rákóczi park.",
+    "One of the finest natural viewpoints over the eastern end of the lake. Good at sunset, with Rákóczi park beside it.",
+    "Einer der schönsten natürlichen Aussichtspunkte am Ostbecken des Balaton. Schön zum Sonnenuntergang, daneben der Rákóczi-Park."
+   ],
+   "d": [
+    "jó sétahely kutyával.",
+    "a good place for a walk.",
+    "schön zum Gassigehen."
+   ],
+   "k": "seta setal walk spazier kilato kilatas view aussicht panorama naplemente sunset sonnenuntergang romantikus romantic romantisch foto photo"
+  },
+  {
+   "c": "walk",
+   "n": "Tátorján tanösvény és Tatárlikak",
+   "p": "Balatonkenese",
+   "m": "Tatárlikak",
+   "t": [
+    "kid"
+   ],
+   "x": [
+    "Könnyű, 2 km-es túra, kb. 45 perc: löszfalba vájt üregek, majd kilátó a 75 méter magas Soós-hegyen.",
+    "An easy 2 km walk of about 45 minutes: caves cut into the bluff, then a lookout on the 75-metre Soós Hill.",
+    "Leichte 2-km-Wanderung, etwa 45 Minuten: Höhlen in der Lösswand, dann ein Aussichtsturm auf dem 75 Meter hohen Soós-Hügel."
+   ],
+   "k": "tura kirandul seta setal walk hike hiking wander spazier kilato kilatas view aussicht barlang cave hohle termeszet nature natur"
+  },
+  {
+   "c": "walk",
+   "n": "Balatoni Bringakör",
+   "p": "Balatonakarattya",
+   "m": "Kisfaludy sétány",
+   "t": [
+    "home"
+   ],
+   "x": [
+    "A 205 km-es Balaton-kör áthalad Akarattyán, és itt csatlakozik hozzá a Budapest–Balaton kerékpárút is. Szakállnak: Akarattyán hosszú emelkedő is van.",
+    "The 205 km cycle route around the lake runs through Akarattya, where the Budapest–Balaton route joins it. There is a long climb in Akarattya.",
+    "Der 205 km lange Radweg um den See führt durch Akarattya, hier mündet auch der Radweg Budapest–Balaton. In Akarattya gibt es einen langen Anstieg."
+   ],
+   "w": [
+    "Kölcsönző, hívja előbb: Balatonkenese, Bikesystem +36 70 277 4818; Akarattya, Csöpi (nyáron) +36 20 551 1602",
+    "Bike hire, call first: Bikesystem, Balatonkenese +36 70 277 4818; Csöpi, Akarattya (summer) +36 20 551 1602",
+    "Fahrradverleih, bitte vorher anrufen: Bikesystem, Balatonkenese +36 70 277 4818; Csöpi, Akarattya (Sommer) +36 20 551 1602"
+   ],
+   "k": "kerekpar bicikli bringa bringazas kolcsonzo bike bicycle cycling cycle hire rental fahrrad rad radweg radfahren verleih tura kirandul"
+  },
+  {
+   "c": "see",
+   "n": "Füredi jégpálya és jégfolyosó",
+   "p": "Balatonfüred",
+   "m": "Zákonyi park",
+   "u": "balatonfuredijegpalya.hu",
+   "t": [
+    "kid"
+   ],
+   "x": [
+    "Három pálya a tóparton, egy kilométeres jégfolyosóval összekötve. Korcsolyát helyben lehet bérelni. Balatonalmádiban is van jégpálya, szintén január 31-ig.",
+    "Three rinks on the lakeshore, linked by a one-kilometre ice path. Skates for hire. There is also a rink in Balatonalmádi, open until 31 January as well.",
+    "Drei Eisbahnen am Seeufer, verbunden durch einen ein Kilometer langen Eispfad. Schlittschuhverleih vor Ort. Auch in Balatonalmádi gibt es eine Eisbahn, ebenfalls bis 31. Januar."
+   ],
+   "w": [
+    "Várhatóan 2027. január 31-ig, naponta 9–11.30, 13–15.30 és 17–20.",
+    "Expected until 31 January 2027, daily 9:00–11:30, 13:00–15:30 and 17:00–20:00.",
+    "Voraussichtlich bis 31. Januar 2027, täglich 9–11.30, 13–15.30 und 17–20 Uhr."
+   ],
+   "k": "jegpalya jeg korcsolya korcsolyazas kori tel teli ice skating skate rink winter eis eisbahn schlittschuh program ausflug csalad family familie",
+   "until": "2027-01-31"
+  },
+  {
+   "c": "see",
+   "n": "BalatoniBob",
+   "p": "Balatonfűzfő",
+   "u": "balatonibob.hu",
+   "t": [
+    "kid"
+   ],
+   "x": [
+    "Két bobpálya, összesen 1,5 km. Mellette kalandpark és kilátóterasz.",
+    "Two bob runs, 1.5 km in total. An adventure park and a viewing terrace are next door.",
+    "Zwei Sommerrodelbahnen, zusammen 1,5 km. Daneben Kletterpark und Aussichtsterrasse."
+   ],
+   "w": [
+    "Egész évben nyitva.",
+    "Open all year.",
+    "Ganzjährig geöffnet."
+   ],
+   "k": "bob bobozas program activity ausflug rodel kalandpark adventure kletter csalad family familie"
+  },
+  {
+   "c": "see",
+   "n": "Veszprémi Állatkert",
+   "p": "Veszprém",
+   "u": "veszpremzoo.hu",
+   "t": [
+    "kid"
+   ],
+   "x": [
+    "Elefántok, orrszarvúk, pingvinek és nagy játszótér. Szánjon rá legalább fél napot.",
+    "Elephants, rhinos, penguins and a big playground. Allow at least half a day.",
+    "Elefanten, Nashörner, Pinguine und ein großer Spielplatz. Planen Sie mindestens einen halben Tag ein."
+   ],
+   "w": [
+    "Az év minden napján nyitva. Januárban és februárban 9–15.",
+    "Open every day of the year. January and February 9:00–15:00.",
+    "Täglich geöffnet. Januar und Februar 9–15 Uhr."
+   ],
+   "d": [
+    "nem vihető be.",
+    "not allowed.",
+    "nicht erlaubt."
+   ],
+   "k": "allatkert allat zoo animal tier program activity ausflug csalad family familie jatszoter playground spielplatz"
+  },
+  {
+   "c": "see",
+   "n": "BalaLand Family Park",
+   "p": "Szántód",
+   "u": "balalandfamilypark.hu",
+   "t": [
+    "rain",
+    "kid"
+   ],
+   "x": [
+    "Óriási fedett játszóház és családi vízi világ csúszdákkal a déli parton. A kinti játszótér télen nem használható, a benti igen.",
+    "A huge indoor playground and a family water world with slides on the southern shore. The outdoor playground is closed in winter, the indoor one is open.",
+    "Riesige Indoor-Spielwelt und Familien-Wasserwelt mit Rutschen am Südufer. Der Spielplatz draußen ist im Winter geschlossen, die Spielwelt drinnen ist geöffnet."
+   ],
+   "w": [
+    "Hétfőtől péntekig 10–19, hétvégén 9–19. Karbantartás miatt zárva lehet, indulás előtt nézze meg a honlapot.",
+    "Mon–Fri 10:00–19:00, weekends 9:00–19:00. It may close for maintenance, so check the website first.",
+    "Mo–Fr 10–19 Uhr, Wochenende 9–19 Uhr. Wegen Wartung kann geschlossen sein, bitte vorher die Website prüfen."
+   ],
+   "k": "jatszohaz jatszoter playground spielplatz spielhaus csuszda slide rutsche medence pool wellness szauna sauna csalad family familie program activity ausflug fedett indoor"
+  },
+  {
+   "c": "see",
+   "n": "Balaton Szabadidő Központ",
+   "p": "Balatonfüred",
+   "m": "Balaton Szabadidő és Konferencia Központ",
+   "u": "balatonkozpont.hu",
+   "t": [
+    "rain"
+   ],
+   "x": [
+    "Sportcsarnok mérkőzésekkel, koncertekkel és előadásokkal, egy épületben a Balaton Mozival. Érdemes megnézni, milyen sportprogram van éppen.",
+    "Sports hall with matches, concerts and shows, in the same building as the Balaton cinema. See which sports events are on.",
+    "Sporthalle mit Spielen, Konzerten und Aufführungen, im selben Gebäude wie das Kino Balaton. Schauen Sie, welche Sportveranstaltungen gerade stattfinden."
+   ],
+   "w": [
+    "A műsor a honlapjukon van.",
+    "See their website for the programme.",
+    "Programm auf der Website."
+   ],
+   "k": "sport sportcsarnok csarnok meccs merkozes kezilabda match game spiel handball halle mozi film cinema movie kino koncert concert konzert program event veranstaltung"
+  },
+  {
+   "c": "see",
+   "n": "Quiar Birtok",
+   "p": "Balatonfőkajár",
+   "u": "quiarbirtok.hu",
+   "t": [
+    "rain"
+   ],
+   "x": [
+    "Kis bioborgászat: olaszrizling, kékfrankos és kadarka, kóstolóval az 500 éves érseki pincében. Akár két főt is fogadnak.",
+    "A small organic winery: Olaszrizling, Kékfrankos and Kadarka, tasted in a 500-year-old archbishop’s cellar. Two guests are enough.",
+    "Kleines Bio-Weingut: Olaszrizling, Kékfrankos und Kadarka, Weinprobe im 500 Jahre alten erzbischöflichen Keller. Schon ab zwei Personen."
+   ],
+   "w": [
+    "Csak bejelentkezéssel: +36 30 471 3967",
+    "By appointment only: +36 30 471 3967",
+    "Nur mit Anmeldung: +36 30 471 3967"
+   ],
+   "k": "bor bio biobor borkostol borkostolo kostol kostolo pince pincelatogatas pinceszet boraszat organikus wine tasting winery cellar organic wein weinprobe weinkeller weingut program ausflug"
+  },
+  {
+   "c": "see",
+   "n": "St. Donat Birtok",
+   "p": "Csopak",
+   "u": "stdonat.hu",
+   "t": [
+    "rain"
+   ],
+   "x": [
+    "Bioborok csopaki és tihanyi dűlőkről, panorámás kóstolótérben. Kóstolás közben a boltozatos pince is megnézhető.",
+    "Organic wines from vineyards in Csopak and Tihany, in a tasting room with a view. You can also see the vaulted cellar during a tasting.",
+    "Bioweine aus Lagen in Csopak und Tihany, im Verkostungsraum mit Aussicht. Bei der Weinprobe ist auch der Gewölbekeller zu sehen."
+   ],
+   "w": [
+    "Egész évben nyitva, az órák évszakonként változnak. Hívja előbb: +36 20 352 5560",
+    "Open all year, hours change with the season. Call first: +36 20 352 5560",
+    "Ganzjährig geöffnet, Zeiten je nach Saison. Bitte vorher anrufen: +36 20 352 5560"
+   ],
+   "k": "bor bio biobor borkostol borkostolo kostol kostolo pince pincelatogatas pinceszet boraszat organikus wine tasting winery cellar organic wein weinprobe weinkeller weingut program ausflug panorama"
+  },
+  {
+   "c": "see",
+   "n": "Zelna Bisztró",
+   "p": "Balatonfüred",
+   "u": "zelna.hu",
+   "t": [
+    "rain"
+   ],
+   "x": [
+    "Egy füredi bioborászat borbárja ételekkel és kóstolócsomagokkal. A saját boraik mellett sok helyi pincészet bora is kóstolható.",
+    "The wine bar of an organic winery in Füred, with food and tasting sets. It also pours wines from many other local wineries.",
+    "Weinbar eines Bio-Weinguts in Füred, mit Küche und Probierpaketen. Neben den eigenen gibt es Weine vieler Winzer der Region."
+   ],
+   "w": [
+    "Csütörtök 16–22, péntek 16–23, szombat 11–23, vasárnap 11–22. Ünnepekkor eltérhet: +36 30 424 0313",
+    "Thu 16:00–22:00, Fri 16:00–23:00, Sat 11:00–23:00, Sun 11:00–22:00. Holiday hours differ: +36 30 424 0313",
+    "Do 16–22, Fr 16–23, Sa 11–23, So 11–22 Uhr. An Feiertagen abweichend: +36 30 424 0313"
+   ],
+   "k": "bor bio biobor borkostol borkostolo kostol kostolo pince pincelatogatas pinceszet boraszat organikus wine tasting winery cellar organic wein weinprobe weinkeller weingut program ausflug etter etel enni ebed vacsora restaurant eat food lunch dinner essen mittag abend"
+  },
+  {
+   "c": "see",
+   "n": "Gyukli Pince",
+   "p": "Balatonfüred",
+   "u": "gyukli.hu",
+   "t": [
+    "dog"
+   ],
+   "x": [
+    "Családi biopincészet panorámás terasszal. Három-, öt- vagy héttételes borsor kis társaságnak is, vezetett kóstoló 10 főtől.",
+    "A family-run organic winery with a panoramic terrace. Flights of three, five or seven wines for small parties too, guided tastings from 10 people.",
+    "Bio-Weingut in Familienhand mit Panoramaterrasse. Proben mit drei, fünf oder sieben Weinen auch für kleine Runden, geführt ab 10 Personen."
+   ],
+   "w": [
+    "Hétfőtől péntekig 9–16, szombaton 11–20. Télen hívja előbb: +36 70 941 2658",
+    "Mon–Fri 9:00–16:00, Sat 11:00–20:00. In winter call first: +36 70 941 2658",
+    "Mo–Fr 9–16, Sa 11–20 Uhr. Im Winter bitte vorher anrufen: +36 70 941 2658"
+   ],
+   "d": [
+    "felügyelettel szívesen látják.",
+    "welcome if supervised.",
+    "unter Aufsicht willkommen."
+   ],
+   "k": "bor bio biobor borkostol borkostolo kostol kostolo pince pincelatogatas pinceszet boraszat organikus wine tasting winery cellar organic wein weinprobe weinkeller weingut program ausflug panorama"
+  },
+  {
+   "c": "see",
+   "n": "Tihanyi Apátság és múzeum",
+   "p": "Tihany",
+   "m": "Tihanyi Bencés Apátság",
+   "u": "tihanyiapatsag.hu",
+   "t": [
+    "rain"
+   ],
+   "w": [
+    "Március végéig 10–16, vasárnap 11.15–16. Január 19. és február 28. között hétfőtől csütörtökig csak a templom és a királykripta látogatható, ingyen.",
+    "Until the end of March 10:00–16:00, Sundays 11:15–16:00. From 19 January to 28 February, Monday to Thursday, only the church and royal crypt are open, free of charge.",
+    "Bis Ende März 10–16 Uhr, sonntags 11.15–16 Uhr. Vom 19. Januar bis 28. Februar sind Montag bis Donnerstag nur Kirche und Königsgruft geöffnet, Eintritt frei."
+   ],
+   "x": [
+    "1055-ben alapított apátság a tó fölött, királysírral és megújult kiállítással.",
+    "An abbey above the lake, founded in 1055, with a royal tomb and a renewed exhibition.",
+    "Abtei über dem See, gegründet 1055, mit Königsgrab und neu gestalteter Ausstellung."
+   ],
+   "k": "muzeum museum templom church kirche program sightseeing latnivalo ausflug kilatas view aussicht"
+  },
+  {
+   "c": "see",
+   "n": "Levendula Ház",
+   "p": "Tihany",
+   "m": "Levendula Ház Tihany",
+   "t": [
+    "rain",
+    "kid"
+   ],
+   "x": [
+    "Interaktív kiállítás vulkánokról és levenduláról, a Belső-tó partján.",
+    "Interactive exhibition on volcanoes and lavender, on the shore of the Inner Lake.",
+    "Interaktive Ausstellung über Vulkane und Lavendel am Ufer des Inneren Sees."
+   ],
+   "w": [
+    "Egész évben nyitva.",
+    "Open all year.",
+    "Ganzjährig geöffnet."
+   ],
+   "d": [
+    "a Belső-tó partjára nem vihető.",
+    "not allowed on the Inner Lake shore.",
+    "am Ufer des Inneren Sees nicht erlaubt."
+   ],
+   "k": "levendula lavender lavendel muzeum museum kiallitas exhibition ausstellung program ausflug"
+  },
+  {
+   "c": "see",
+   "n": "Vitorlázeum",
+   "p": "Balatonfüred",
+   "t": [
+    "kid"
+   ],
+   "x": [
+    "A balatoni vitorlázás története játékos, kipróbálható kiállításon, az első vitorlásklub épületében.",
+    "The story of sailing on Lake Balaton in a playful, hands-on exhibition, in the building of the lake’s first sailing club.",
+    "Die Geschichte des Segelns am Balaton als Ausstellung zum Mitmachen, im Gebäude des ersten Segelclubs am See."
+   ],
+   "w": [
+    "Télen zárva, 2027. május 1-jén nyit. Szezonban szerdától vasárnapig 10–18.",
+    "Closed for winter, reopens on 1 May 2027. In season Wed–Sun 10:00–18:00.",
+    "Im Winter geschlossen, ab 1. Mai 2027 wieder geöffnet. In der Saison Mi–So 10–18 Uhr."
+   ],
+   "k": "vitorlas vitorlazas hajo sailing sail boat segeln segel boot muzeum museum kiallitas exhibition ausstellung program ausflug"
+  },
+  {
+   "c": "see",
+   "n": "Veszprémi várnegyed",
+   "p": "Veszprém",
+   "u": "veszpreminfo.hu",
+   "t": [],
+   "x": [
+    "Ezeréves székesegyház, kápolnák és szűk utcák a várhegyen. A negyed megújul, ezért nézze meg előre, mi látogatható.",
+    "A thousand-year-old cathedral, chapels and narrow streets on the castle hill. The quarter is being restored, so check what is open.",
+    "Tausendjähriger Dom, Kapellen und enge Gassen auf dem Burgberg. Das Viertel wird erneuert, bitte vorher prüfen, was geöffnet ist."
+   ],
+   "k": "var castle burg templom church kirche varos city stadt seta walk latnivalo sightseeing ausflug program muzeum museum"
+  },
+  {
+   "c": "info",
+   "n": [
+    "Mennyi a strandbelépő?",
+    "How much is the beach?",
+    "Was kostet der Strand?"
+   ],
+   "t": [
+    "home"
+   ],
+   "x": [
+    "Bercsényi és Lidó strand, 2026-os árak: felnőtt 1900 Ft, diák és nyugdíjas 1200 Ft, családi jegy 4500 Ft. 16 óra után 1200, illetve 800 Ft. 3 éves korig és 70 év fölött ingyenes a Bercsényi strandon.",
+    "Bercsényi and Lidó beaches, 2026 prices: adults 1,900 HUF, students and pensioners 1,200 HUF, family ticket 4,500 HUF. After 16:00 it is 1,200 or 800 HUF. At Bercsényi, children up to 3 and people over 70 enter free.",
+    "Strände Bercsényi und Lidó, Preise 2026: Erwachsene 1.900 Ft, Schüler, Studenten und Rentner 1.200 Ft, Familienkarte 4.500 Ft. Ab 16 Uhr 1.200 bzw. 800 Ft. Am Bercsényi-Strand sind Kinder bis 3 und Personen über 70 frei."
+   ],
+   "k": "strand beach belepo belepojegy jegy ticket price prices much cost kost kostet eintritt preis ar arak mennyi"
+  },
+  {
+   "c": "info",
+   "n": [
+    "Hogyan jutunk le a strandra?",
+    "How do we get down to the beach?",
+    "Wie kommen wir zum Strand?"
+   ],
+   "t": [
+    "home"
+   ],
+   "x": [
+    "Akarattya magasparton fekszik, a strandok a partfal alján vannak. Lejutni a Bercsényi vagy a Koppány lejárón lehet, gyalog a Kisfaludy sétány lépcsőjén is. Szezonban az önkormányzat elektromos kisbusza segít. A Lidó strandnál a parkolás 2000 Ft (2026).",
+    "Akarattya sits on a high bluff, with the beaches at its foot. Go down by the Bercsényi or Koppány road, or on foot by the stairs from the Kisfaludy promenade. The council runs an electric shuttle in season. Parking at Lidó beach is 2,000 HUF (2026).",
+    "Akarattya liegt auf einem Hochufer, die Strände darunter. Hinunter geht es über die Zufahrten Bercsényi oder Koppány oder zu Fuß über die Treppe an der Kisfaludy-Promenade. In der Saison hilft ein Elektro-Shuttle der Gemeinde. Parken am Lidó-Strand kostet 2.000 Ft (2026)."
+   ],
+   "k": "strand beach parkol parken lejut lepcso stairs treppe busz shuttle auto car"
+  },
+  {
+   "c": "info",
+   "n": [
+    "Úszhat a kutya a Balatonban?",
+    "Can my dog swim in the lake?",
+    "Darf der Hund im Balaton baden?"
+   ],
+   "t": [
+    "dog"
+   ],
+   "x": [
+    "Akarattyán nem: az önkormányzati rendelet szerint kutya nem vihető be a strandokra, és a Balatonban sem fürdethető. A strandra csak vakvezető kutya vihető be. A legközelebbi kijelölt kutyafürdető Balatonföldváron van, és ingyenes. Siófokon 2026 óta a nem kijelölt fürdőhelyeken is fürödhet a kutya.",
+    "Not in Akarattya: under local council rules dogs may not be taken onto the beaches or bathed in the lake. Only guide dogs are allowed on the beach. The nearest official dog bathing spot is in Balatonföldvár and is free. Since 2026 dogs may also bathe in Siófok, away from the designated beaches.",
+    "In Akarattya nicht: Laut Gemeindeverordnung dürfen Hunde weder an die Strände mitgenommen noch im Balaton gebadet werden. Nur Blindenführhunde sind am Strand erlaubt. Die nächste offizielle Hundebadestelle ist in Balatonföldvár und kostenlos. In Siófok dürfen Hunde seit 2026 auch außerhalb der ausgewiesenen Badestellen ins Wasser."
+   ],
+   "m": "Kutyafürdetőhely Balatonföldvár",
+   "p": "",
+   "k": "strand beach usz uszhat swim schwimm baden furod furdes",
+   "law": true
+  },
+  {
+   "c": "info",
+   "n": [
+    "Mit tegyünk, ha orvos kell?",
+    "What if we need a doctor?",
+    "Was tun, wenn wir einen Arzt brauchen?"
+   ],
+   "t": [
+    "home"
+   ],
+   "x": [
+    "Életveszélyben hívja a 112-t. Ha nem életveszély, de nem várhat, az orvosi ügyelet száma 1830: hétköznap 16 órától reggel 8-ig, hétvégén és ünnepnap egész nap. Gyerekekkel is ezt hívja.",
+    "In a life-threatening emergency call 112. If it is not life-threatening but cannot wait, call the out-of-hours doctor on 1830: weekdays 16:00 to 8:00, all day at weekends and on public holidays. The same number covers children.",
+    "Bei Lebensgefahr 112 anrufen. Wenn es nicht lebensbedrohlich ist, aber nicht warten kann, hilft der ärztliche Bereitschaftsdienst unter 1830: werktags 16 bis 8 Uhr, an Wochenenden und Feiertagen rund um die Uhr. Die Nummer gilt auch für Kinder."
+   ],
+   "k": "orvos ugyelet beteg baleset mento doktor doctor medical emergency ambulance hospital ill sick arzt notarzt notfall krank krankenhaus bereitschaft"
+  },
+  {
+   "c": "info",
+   "n": [
+    "Hol van gyógyszertár?",
+    "Where is the nearest pharmacy?",
+    "Wo ist eine Apotheke?"
+   ],
+   "p": "Balatonkenese",
+   "m": "Tátorján Patika",
+   "t": [],
+   "x": [
+    "Tátorján Patika, Fő utca 23.",
+    "Tátorján Patika, Fő utca 23.",
+    "Tátorján Patika, Fő utca 23."
+   ],
+   "w": [
+    "Hétköznap 8–18. Hétvégén hívja előbb: +36 88 481 283",
+    "Weekdays 8:00–18:00. At weekends call first: +36 88 481 283",
+    "Werktags 8–18 Uhr. Am Wochenende bitte vorher anrufen: +36 88 481 283"
+   ],
+   "k": "gyogyszertar gyogyszer patika pharmacy chemist medicine apotheke medikament"
+  },
+  {
+   "c": "info",
+   "n": [
+    "Hol vásárolhatunk be?",
+    "Where can we buy groceries?",
+    "Wo können wir einkaufen?"
+   ],
+   "t": [
+    "home"
+   ],
+   "x": [
+    "A legközelebbi bolt a Penny, a főúton lévő parkolónál. Balatonkenese központjában is van bolt, Balatonfűzfőn és Siófokon Lidl, Balatonalmádiban Aldi.",
+    "The nearest shop is Penny, by the parking area on the main road. There are shops in the centre of Balatonkenese, a Lidl in Balatonfűzfő and Siófok, and an Aldi in Balatonalmádi.",
+    "Der nächste Laden ist Penny beim Parkplatz an der Hauptstraße. Weitere Geschäfte gibt es im Zentrum von Balatonkenese, Lidl in Balatonfűzfő und Siófok, Aldi in Balatonalmádi."
+   ],
+   "k": "bolt vasarol vasarl bevasarl penny lidl aldi shop shopping grocer groceries supermarket einkauf laden elelmiszer"
+  }
+ ],
+ "events": [
+  {
+   "title": [
+    "Karácsonyi dallamok",
+    "Christmas melodies",
+    "Weihnachtsmelodien"
+   ],
+   "town": "Balatonfüred",
+   "place": "Balatonfüred Kongresszusi Központ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time": "19:00",
+   "x": [
+    "Ünnepi koncert kamaraegyüttessel és kórussal.",
+    "A festive concert with a chamber ensemble and choir.",
+    "Festliches Konzert mit Kammerensemble und Chor."
+   ],
+   "t": [
+    "rain"
+   ],
+   "source_url": "https://www.programturizmus.hu/ajanlat-balatonfuredi-esemenynaptar.html"
+  },
+  {
+   "title": [
+    "Érdi Tamás zongoraestje",
+    "Piano recital by Tamás Érdi",
+    "Klavierabend mit Tamás Érdi"
+   ],
+   "town": "Balatonfüred",
+   "place": "Anna Grand Hotel",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "time": "18:00",
+   "x": [
+    "Szóló zongoraest az Anna Grand Hotelben.",
+    "A solo piano evening at the Anna Grand Hotel.",
+    "Solo-Klavierabend im Anna Grand Hotel."
+   ],
+   "t": [
+    "rain"
+   ],
+   "source_url": "https://www.programturizmus.hu/ajanlat-balatonfuredi-esemenynaptar.html"
+  },
+  {
+   "title": [
+    "Operettparádé, évbúcsúztató koncert",
+    "Operetta gala to close the year",
+    "Operettengala zum Jahresausklang"
+   ],
+   "town": "Balatonfüred",
+   "place": "Balatonfüred Kongresszusi Központ",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "time": "19:00",
+   "x": [
+    "Operettest az év utolsó napjaiban.",
+    "An evening of operetta in the last days of the year.",
+    "Ein Operettenabend in den letzten Tagen des Jahres."
+   ],
+   "t": [
+    "rain"
+   ],
+   "source_url": "https://www.programturizmus.hu/ajanlat-balatonfuredi-esemenynaptar.html"
+  },
+  {
+   "title": [
+    "Szilveszter a füredi jégpályán",
+    "New Year’s Eve at the Füred ice rink",
+    "Silvester auf der Eisbahn in Füred"
+   ],
+   "town": "Balatonfüred",
+   "place": "Balatonfüredi Jégpálya",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "",
+   "x": [
+    "Városi szilveszter a tóparti jégpályánál.",
+    "The town sees out the year at the lakeside ice rink.",
+    "Die Stadt feiert Silvester an der Eisbahn am See."
+   ],
+   "t": [],
+   "source_url": "https://hellobalaton.hu/program/szilveszter-a-balatonfuredi-jegpalyan-2026-december-31/"
+  },
+  {
+   "title": [
+    "Szilveszteri utcaünnep",
+    "New Year’s Eve street party",
+    "Silvester-Straßenfest"
+   ],
+   "town": "Veszprém",
+   "place": "Belváros",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "20:00",
+   "x": [
+    "Szabadtéri mulatság a belváros három terén, hajnalig.",
+    "An open-air party on three squares in the centre, until dawn.",
+    "Feier unter freiem Himmel auf drei Plätzen im Zentrum, bis zum Morgengrauen."
+   ],
+   "t": [],
+   "source_url": "https://hellobalaton.hu/program/szilveszteri-utcaunnep-veszprem-2026/"
+  },
+  {
+   "title": [
+    "Újévi orgonahangverseny, Elischer Balázs",
+    "New Year’s organ concert, Balázs Elischer",
+    "Neujahrs-Orgelkonzert, Balázs Elischer"
+   ],
+   "town": "Tihany",
+   "place": "Tihanyi Bencés Apátság",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "16:00",
+   "x": [
+    "Orgonakoncert az apátsági templomban, az év első napján.",
+    "An organ concert in the abbey church on the first day of the year.",
+    "Orgelkonzert in der Abteikirche am ersten Tag des Jahres."
+   ],
+   "t": [
+    "rain"
+   ],
+   "source_url": "https://balatonnaptar.hu/programok/2027-01-01-ujevi-hangverseny-elischer-balazs-orgonamuvesz-tihanyi-bences-apatsag-tihany"
+  },
+  {
+   "title": [
+    "Újévi koncert, Mendelssohn Kamarazenekar",
+    "New Year’s concert, Mendelssohn Chamber Orchestra",
+    "Neujahrskonzert, Mendelssohn-Kammerorchester"
+   ],
+   "town": "Veszprém",
+   "place": "Hangvilla",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "19:00",
+   "x": [
+    "Évnyitó komolyzenei koncert Veszprém belvárosában.",
+    "A classical concert to open the year in the centre of Veszprém.",
+    "Klassisches Konzert zum Jahresauftakt im Zentrum von Veszprém."
+   ],
+   "t": [
+    "rain"
+   ],
+   "source_url": "https://balatonnaptar.hu/programok/2027-01-01-ujevi-koncert-a-mendelssohn-kamarazenekarral-hangvilla-veszprem-veszprem"
+  },
+  {
+   "title": [
+    "Charlie, pezsgős újévi koncert",
+    "Charlie, New Year’s concert with sparkling wine",
+    "Charlie, Neujahrskonzert mit Sekt"
+   ],
+   "town": "Balatonfüred",
+   "place": "Balatonfüred Kongresszusi Központ",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "",
+   "x": [
+    "Blues és rock Charlie ismert dalaival.",
+    "Blues and rock with the well-known songs of Hungarian singer Charlie.",
+    "Blues und Rock mit den bekannten Liedern des ungarischen Sängers Charlie."
+   ],
+   "t": [
+    "rain"
+   ],
+   "source_url": "https://hellobalaton.hu/program/charlie-pezsgos-ujevi-koncert-balatonfured-2027-januar-2/"
+  },
+  {
+   "title": [
+    "Taiko Drummers, japán dobkoncert",
+    "Taiko Drummers, Japanese drumming",
+    "Taiko Drummers, japanische Trommeln"
+   ],
+   "town": "Balatonfüred",
+   "place": "Balatonfüred Kongresszusi Központ",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": "19:00",
+   "x": [
+    "Hagyományos japán dobok mai színpadi látvánnyal.",
+    "Traditional Japanese drums with a modern stage show.",
+    "Traditionelle japanische Trommeln mit moderner Bühnenshow."
+   ],
+   "t": [
+    "rain"
+   ],
+   "source_url": "https://www.programturizmus.hu/ajanlat-balatonfuredi-esemenynaptar.html"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8">
+<title>Chill Garden környékkalauz</title>
+<meta name="claude:search" content="Searchable local guide for guests of Chill Garden Loft in Balatonakarattya, Lake Balaton. Visitors type a question or tap a filter (with a dog, with children, in the rain) to find current events, restaurants, beaches, walks and day trips. Hungarian, English and German. Dark green with a sunset photo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/* Figtree saját fájlból (SIL OFL 1.1, lásd figtree-OFL.txt) */
+@font-face{font-family:Figtree;font-style:normal;font-weight:300 900;font-display:swap;src:url(figtree-latin-ext.woff2) format('woff2');unicode-range:U+100-113,U+116-127,U+12A-12B,U+12E-130,U+132-137,U+139-13E,U+141-148,U+14A-14D,U+150-151,U+154-161,U+164-165,U+16A-17E,U+218-21B,U+1E9E}
+@font-face{font-family:Figtree;font-style:normal;font-weight:300 900;font-display:swap;src:url(figtree-latin.woff2) format('woff2');unicode-range:U+20-7E,U+A0-AC,U+AE-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1813);--ink:light-dark(#17261e,#eaf1ec);--soft:light-dark(#4d5c53,#a9b8af);--line:light-dark(#d3ddd6,#2c3d33);--deep:#1f3b2d;--amber:#f2b233;--link:light-dark(#22643c,#f2b233)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin:auto;padding-inline:20px}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--deep);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px}
+.top b{font-size:17px}
+.lang{display:flex;gap:4px}
+.lang button{min-width:44px;min-height:44px;background:none;border:0;border-radius:8px;color:#fff;font-weight:500}
+.lang [aria-pressed=true]{background:#fff;color:var(--deep);font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch}
+.say{padding:clamp(24px,5vw,56px) clamp(20px,4vw,56px) clamp(28px,5vw,60px) max(20px,calc((100vw - 1080px)/2))}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em;text-wrap:balance}
+.hero p{margin:0 0 22px;max-width:46ch;color:#d3ddd6}
+.hero img{width:100%;height:100%;min-height:200px;object-fit:cover;display:block}
+.q{display:flex;background:#fff;border-radius:12px;overflow:hidden}
+.q input{flex:1;border:0;background:none;color:#17261e;padding:15px 16px;font-size:17px;outline-offset:-3px}
+.q input::placeholder{color:#5c6b62}
+.q button{border:0;background:var(--amber);color:#17261e;font-weight:700;padding:0 20px;min-height:52px}
+.try{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.try button{background:none;border:1px solid #6d8a7a;color:#fff;border-radius:99px;padding:9px 15px;min-height:44px;text-align:start}
+.try button:hover{background:#2a4b3a}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{height:190px;min-height:0;order:-1}.say{padding:24px 20px 30px}}
+</style>
+<header>
+<div class="w top"><b>Chill Garden Loft</b><div class="lang" id="lang"></div></div>
+<div class="hero"><div class="say"><h1 id="h"></h1><p id="lead"></p>
+<form class="q" id="form" role="search"><input id="search" type="search" autocomplete="off"><button id="go"></button></form>
+<div class="try" id="try"></div></div>
+<img src="naplemente.jpg" alt="" id="pic"></div>
+</header>
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:22px 6px}
+.bar button{border:1.5px solid var(--line);background:none;border-radius:99px;padding:8px 16px;min-height:44px;font-weight:500}
+.bar [aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+#clear{border-color:transparent;text-decoration:underline}
+#count{margin:6px 0 0;color:var(--soft)}
+section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 40px;padding-block:34px;border-top:1px solid var(--line)}
+main section:first-child{border:0}
+h2{font-size:26px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 36px}
+article h3{font-size:19px;line-height:1.25;margin:0}
+article p{margin:6px 0 0}
+.town{color:var(--soft);margin:2px 0 0}
+.fav{display:inline-block;background:var(--amber);color:#17261e;border-radius:5px;padding:1px 8px;font-size:14px;font-weight:600;margin-inline-start:8px;vertical-align:2px}
+.more{justify-self:start;border:1.5px solid var(--line);background:none;border-radius:99px;padding:8px 18px;min-height:44px;font-weight:600}
+.when{font-weight:600}.dog{color:var(--soft)}
+.act{display:flex;flex-wrap:wrap;gap:0 18px}.act a{padding-block:10px;font-weight:600}
+#none{padding-block:36px 60px;max-width:56ch}
+footer{background:var(--deep);color:#fff;margin-top:30px}footer .w{padding-block:36px;display:grid;gap:6px}
+footer h2{color:#fff}footer p{margin:0;color:#d3ddd6;max-width:70ch}footer a{color:var(--amber);font-weight:600}
+@media(max-width:860px){section{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media(max-width:600px){.list{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="w"><div class="bar" id="bar"></div><p id="count" role="status"></p></div>
+<main class="w" id="out"></main>
+<div class="w" id="none" hidden><h2 id="noneH"></h2><p id="noneP"></p></div>
+<footer><div class="w"><h2 id="askH"></h2><p><span id="askP"></span> <a href="mailto:edina@chillgarden.net">edina@chillgarden.net</a></p><p id="chk"></p></div></footer>
+<script>
+{
+// ── SZÖVEGEK ──
+const UI={
+hu:{h:'Mihez van kedve ma?',lead:'Éttermek, strandok, séták és esős napi programok a Chill Garden Loft környékén. Írja be, mit keres, vagy válasszon.',ph:'Például: reggeli kutyával',go:'Keresés',
+try:['Milyen programok vannak most?','Hol reggelizzünk?','Úszhat a kutya a Balatonban?','Mit csináljunk esőben?','Mennyi a strandbelépő?'],
+f:{dog:'Kutyával',kid:'Gyerekkel',rain:'Esőben is',home:'Akarattyán'},clear:'Szűrők törlése',n:n=>n+' találat',all:'Minden ajánlat',
+src:'Részletek',more:n=>'Mind a '+n+' program',cat:{now:'Most aktuális',eat:'Enni, inni',water:'Strand és víz',walk:'Séta és kilátás',see:'Programok',info:'Jó tudni'},map:'Térkép',web:'Honlap',fav:'Kedvencünk',dog:'Kutya: ',
+noneH:'Erre most nincs válaszunk',noneP:'Próbálja egy másik szóval, vagy írjon nekünk: edina@chillgarden.net',
+askH:'Nem találta meg, amit keres?',askP:'Írjon nekünk, szívesen adunk tippet:',chk:'Az állandó helyeket 2026 decemberének végén néztük át, a programokat a rendszer naponta frissíti nyilvános programoldalakról. A nyitvatartás télen és ünnepnapokon gyakran változik, ezért indulás előtt érdemes rákérdezni.'},
+en:{h:'What do you feel like doing today?',lead:'Restaurants, beaches, walks and rainy-day ideas around Chill Garden Loft. Type what you are looking for, or pick one.',ph:'For example: breakfast with a dog',go:'Search',
+try:['What is on now?','Where can we have breakfast?','Can my dog swim in the lake?','What can we do in the rain?','How much is the beach?'],
+f:{dog:'With a dog',kid:'With children',rain:'Good in the rain',home:'In Akarattya'},clear:'Clear filters',n:n=>n+(n==1?' result':' results'),all:'All recommendations',
+src:'Details',more:n=>'All '+n+' events',cat:{now:'On now',eat:'Eat and drink',water:'Beach and water',walk:'Walks and views',see:'Things to do',info:'Good to know'},map:'Map',web:'Website',fav:'Our favourite',dog:'Dogs: ',
+noneH:'We have no answer to that yet',noneP:'Try another word, or write to us: edina@chillgarden.net',
+askH:'Did not find what you need?',askP:'Write to us, we are happy to help:',chk:'Places were checked in late December 2026. Events are updated automatically every day from public listings. Opening hours often change in winter and on public holidays, so please check before you set off.'},
+de:{h:'Worauf haben Sie heute Lust?',lead:'Restaurants, Strände, Spaziergänge und Ideen für Regentage rund um das Chill Garden Loft. Geben Sie ein, was Sie suchen, oder wählen Sie aus.',ph:'Zum Beispiel: Frühstück mit Hund',go:'Suchen',
+try:['Was ist gerade los?','Wo können wir frühstücken?','Darf der Hund im Balaton baden?','Was tun bei Regen?','Was kostet der Strand?'],
+f:{dog:'Mit Hund',kid:'Mit Kindern',rain:'Auch bei Regen',home:'In Akarattya'},clear:'Filter löschen',n:n=>n+' Treffer',all:'Alle Empfehlungen',
+src:'Details',more:n=>'Alle '+n+' Veranstaltungen',cat:{now:'Gerade aktuell',eat:'Essen und Trinken',water:'Strand und Wasser',walk:'Spaziergang und Aussicht',see:'Ausflüge',info:'Gut zu wissen'},map:'Karte',web:'Website',fav:'Unser Favorit',dog:'Hunde: ',
+noneH:'Darauf haben wir noch keine Antwort',noneP:'Versuchen Sie es mit einem anderen Wort oder schreiben Sie uns: edina@chillgarden.net',
+askH:'Nicht gefunden, was Sie suchen?',askP:'Schreiben Sie uns, wir helfen gern:',chk:'Die Orte wurden Ende Dezember 2026 geprüft. Veranstaltungen werden täglich automatisch aus öffentlichen Kalendern aktualisiert. Die Öffnungszeiten ändern sich im Winter und an Feiertagen oft, bitte fragen Sie vorher nach.'}};
+// ── ADATOK ──  előbb a mentett guide.json, utána a szerver friss adata
+const API='';  // a kalauz-szerver címe, például 'https://kalauz-xxxx.up.railway.app'
+let P=[],index=[];
+const NOW='program programok esemeny esemenyek most aktualis ma hetvege koncert event events now today weekend concert veranstaltung heute wochenende gerade los aktuell konzert';
+// ── MŰKÖDÉS ──
+const TAG={dog:'kutya kutyas kutyabarat eb dog dogs hund hunde',kid:'gyerek gyermek csalad child children kid kids family kinder kind familie',rain:'eso esos rossz rain rainy regen fedett indoor',home:'akarattya gyalog kozel near nearby nahe'};
+const STOP=new Set('hol hova mit mikor hogy hogyan van vannak lehet csinaljunk menjunk szeretnek egy meg nem jo ajanl the and can where what when how our for with need want does have get you there are wir wie was wann das der die den ein eine mit bei kann konnen darf gibt gutes tun ich und fur balaton balatonban lake todo hely helyek place places'.split(' '));
+const $=i=>document.getElementById(i),L=['hu','en','de'];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
+const words=s=>norm(s).split(/[^a-z0-9]+/).filter(Boolean);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let lang='hu',on=new Set(),query='';
+const reindex=()=>index=P.map(p=>({key:words(p.k+' '+p.t.map(t=>TAG[t]).join(' ')),name:words([].concat(p.n).join(' ')+' '+(p.p||'')+' '+(p.p||'').replace('Balaton','')),text:words(p.x.join(' '))}));
+const hit=(w,t)=>w.length>2&&(w.startsWith(t)||(w.length>3?t.startsWith(w):t.startsWith(w)&&t.length<w.length+4));
+function find(){
+  const toks=[...new Set(words(query).filter(t=>t.length>2&&!STOP.has(t)))];
+  let r=P.map((p,i)=>{let n=0,s=0;for(const t of toks){const a=index[i],v=a.name.some(w=>hit(w,t))?4:a.key.some(w=>hit(w,t))?3:a.text.some(w=>t.length>3&&w.startsWith(t))?1:0;if(v){n++;s+=v}}return{p,n,s}});
+  if(toks.length){const m=Math.max(...r.map(o=>o.n));r=m?r.filter(o=>o.n==m):[]}
+  else if(query.trim())r=[];
+  return r.filter(o=>[...on].every(t=>o.p.t.includes(t))).sort((a,b)=>b.s-a.s).map(o=>o.p);
+}
+const q=p=>encodeURIComponent((p.m||p.n)+' '+(p.p||''));
+const fmt=(d,o)=>new Intl.DateTimeFormat(lang=='en'?'en-GB':lang,{timeZone:'UTC',month:'long',day:'numeric',...o}).format(new Date(d+'T12:00:00Z'));
+const when=p=>(p.s==p.e?fmt(p.s,{weekday:'long'}):fmt(p.s)+' – '+fmt(p.e))+(p.h?', '+p.h:'')+(p.at?' · '+p.at:'');
+function card(p){const i=L.indexOf(lang),u=UI[lang],n=Array.isArray(p.n)?p.n[i]:p.n;
+  return `<article><h3>${esc(n)}${p.fav?`<span class="fav">${u.fav}</span>`:''}</h3>${p.p?`<p class="town">${esc(p.p)}</p>`:''}<p>${esc(p.x[i])}</p>${p.s?`<p class="when">${esc(when(p))}</p>`:''}${p.w?`<p class="when">${esc(p.w[i])}</p>`:''}${p.d?`<p class="dog">${u.dog}${esc(p.d[i])}</p>`:''}${p.c!='info'||p.m?`<div class="act"><a href="https://www.google.com/maps/search/?api=1&query=${q(p)}" target="_blank" rel="noopener">${u.map}</a>${p.u?`<a href="https://${esc(p.u)}" target="_blank" rel="noopener">${u.web}</a>`:''}${p.src?`<a href="${esc(p.src)}" target="_blank" rel="noopener">${u.src}</a>`:''}${p.law?`<a href="https://njt.jog.gov.hu/jogszabaly/2022-4-SP-5Y3657" target="_blank" rel="noopener">${['Önkormányzati rendelet','Council rules (in Hungarian)','Gemeindeverordnung (ungarisch)'][i]}</a>`:''}</div>`:''}</article>`}
+let allNow=false;
+function draw(){const u=UI[lang],r=find();
+  let cats=[...new Set(r.map(p=>p.c))];if(!query.trim())cats=Object.keys(u.cat).filter(c=>cats.includes(c));
+  const act=query.trim()||on.size;
+  // szűrés nélkül csak a négy legközelebbi program látszik, a többi gombbal nyílik
+  $('out').innerHTML=cats.map(c=>{const a=r.filter(p=>p.c==c),cut=c=='now'&&!act&&!allNow&&a.length>4;return `<section><h2>${u.cat[c]}</h2><div class="list">${(cut?a.slice(0,4):a).map(card).join('')}${cut?`<button class="more" type="button">${u.more(a.length)}</button>`:''}</div></section>`}).join('');
+  $('count').textContent=act?u.n(r.length):u.all;$('none').hidden=!!r.length;$('clear').hidden=!act;
+  document.querySelectorAll('#bar [data-t]').forEach(b=>b.setAttribute('aria-pressed',on.has(b.dataset.t)));
+}
+function setLang(l){lang=l;const u=UI[l];document.documentElement.lang=l;
+  $('lang').innerHTML=L.map(x=>`<button data-l="${x}" lang="${x}" aria-pressed="${x==l}">${x.toUpperCase()}</button>`).join('');
+  for(const i of ['h','lead','noneH','noneP','askH','askP','chk'])$(i).textContent=u[i];
+  $('go').textContent=u.go;$('search').placeholder=u.ph;$('search').setAttribute('aria-label',u.go);
+  $('try').innerHTML=u.try.map(t=>`<button type="button">${t}</button>`).join('');
+  $('bar').innerHTML=Object.entries(u.f).map(([k,v])=>`<button data-t="${k}">${v}</button>`).join('')+`<button id="clear">${u.clear}</button>`;
+  draw()}
+const show=()=>$('bar').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('lang').onclick=e=>{const l=e.target.dataset.l;if(l){query=$('search').value='';history.replaceState(null,'','#'+l);setLang(l)}};
+$('search').oninput=e=>{query=e.target.value;draw()};
+$('form').onsubmit=e=>{e.preventDefault();$('search').blur();show()};
+$('try').onclick=e=>{if(e.target.tagName=='BUTTON'){on.clear();query=$('search').value=e.target.textContent;draw();show()}};
+$('out').onclick=e=>{if(e.target.className=='more'){allNow=true;draw();document.querySelectorAll('#out article')[4]?.querySelector('a')?.focus()}};
+$('bar').onclick=e=>{const t=e.target.dataset.t;if(t)on.has(t)?on.delete(t):on.add(t);else if(e.target.id=='clear'){on.clear();query=$('search').value=''}else return;draw()};
+const fromHash=()=>L.includes(location.hash.slice(1))?location.hash.slice(1):null;
+addEventListener('hashchange',()=>{const l=fromHash();if(l&&l!=lang)setLang(l)});
+const day=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Budapest',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+function use(g){if(!g||!Array.isArray(g.places)||!g.places.length)return false;const d=day();
+  P=[...(g.events||[]).filter(e=>e.end>=d&&/^https:\/\//.test(e.source_url)).sort((a,b)=>a.start<b.start?-1:1).map(e=>({c:'now',n:e.title,p:e.town,at:e.place,m:e.place,s:e.start,e:e.end,h:e.time,x:e.x,t:e.t||[],src:e.source_url,k:NOW})),...g.places.filter(p=>!p.until||p.until>=d)];
+  reindex();draw();return true}
+const load=async(u,ms)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(u,{signal:c.signal});return r.ok?await r.json():null}catch{return null}finally{clearTimeout(t)}};
+const mem={get(){try{return JSON.parse(localStorage.getItem('kalauz'))}catch{return null}},set(g){try{localStorage.setItem('kalauz',JSON.stringify(g))}catch{}}};
+setLang(fromHash()||(L.includes(navigator.language.slice(0,2))?navigator.language.slice(0,2):'hu'));
+(async()=>{
+  const fresh=API?load(API+'/api/guide',8000):null;
+  if(!(API&&use(mem.get())))use(await load('guide.json',8000));
+  const g=await fresh;if(use(g))mem.set(g);
+})();
+}
+</script></body></html>
