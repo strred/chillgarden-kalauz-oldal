@@ -338,7 +338,7 @@
    "n": "Balatonfüredi Városi Uszoda",
    "p": "Balatonfüred",
    "m": "Városi Uszoda",
-   "u": "balatonkozpont.hu",
+   "u": "balatonkozpont.hu/uszoda/nyitva-tartas/",
    "t": [
     "rain",
     "kid"
@@ -349,9 +349,9 @@
     "Schwimmbecken und 30 °C warmes Lehrbecken, dazu ein Wellnessbereich mit Whirlpool, Dampfkabine, finnischer Sauna und Infrarotsauna. Wellness kostet extra."
    ],
    "w": [
-    "Hétfőtől szombatig 6, vasárnap 8 órától. A zárásról érdeklődjön: +36 30 960 1929",
-    "Monday to Saturday from 6:00, Sunday from 8:00. Ask about closing time: +36 30 960 1929",
-    "Montag bis Samstag ab 6, Sonntag ab 8 Uhr. Schließzeit bitte erfragen: +36 30 960 1929"
+    "Hétfőtől szombatig 6–20, vasárnap és ünnepnap 8–17.30. 2026. december 31-én 8–14.30. Érdeklődés: +36 30 960 1929",
+    "Mon–Sat 6:00–20:00, Sundays and public holidays 8:00–17:30. On 31 December 2026: 8:00–14:30. Enquiries: +36 30 960 1929",
+    "Mo–Sa 6–20 Uhr, sonntags und feiertags 8–17.30 Uhr. Am 31. Dezember 2026: 8–14.30 Uhr. Auskunft: +36 30 960 1929"
    ],
    "k": "uszoda usz swim pool schwimm hallenbad szauna sauna wellness gozkabin steam dampf jakuzzi jacuzzi whirlpool fedett indoor"
   },
@@ -494,9 +494,9 @@
     "Riesige Indoor-Spielwelt und Familien-Wasserwelt mit Rutschen am Südufer. Der Spielplatz draußen ist im Winter geschlossen, die Spielwelt drinnen ist geöffnet."
    ],
    "w": [
-    "Hétfőtől péntekig 10–19, hétvégén 9–19. Karbantartás miatt zárva lehet, indulás előtt nézze meg a honlapot.",
-    "Mon–Fri 10:00–19:00, weekends 9:00–19:00. It may close for maintenance, so check the website first.",
-    "Mo–Fr 10–19 Uhr, Wochenende 9–19 Uhr. Wegen Wartung kann geschlossen sein, bitte vorher die Website prüfen."
+    "2027. január 12. és március 6. között karbantartás miatt zárva. Egyébként hétfőtől péntekig 10–19, hétvégén 9–19. Indulás előtt hívja: +36 84 526 827",
+    "Closed for maintenance from 12 January to 6 March 2027. Otherwise Mon–Fri 10:00–19:00, weekends 9:00–19:00. Call before you set off: +36 84 526 827",
+    "Vom 12. Januar bis 6. März 2027 wegen Wartung geschlossen. Sonst Mo–Fr 10–19 Uhr, Wochenende 9–19 Uhr. Bitte vorher anrufen: +36 84 526 827"
    ],
    "k": "jatszohaz jatszoter playground spielplatz spielhaus csuszda slide rutsche medence pool wellness szauna sauna csalad family familie program activity ausflug fedett indoor"
   },

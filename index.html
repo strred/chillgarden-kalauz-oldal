@@ -132,8 +132,10 @@ function find(){
 const q=p=>encodeURIComponent((p.m||p.n)+' '+(p.p||''));
 const fmt=(d,o)=>new Intl.DateTimeFormat(lang=='en'?'en-GB':lang,{timeZone:'UTC',month:'long',day:'numeric',...o}).format(new Date(d+'T12:00:00Z'));
 const when=p=>(p.s==p.e?fmt(p.s,{weekday:'long'}):fmt(p.s)+' – '+fmt(p.e))+(p.h?', '+p.h:'')+(p.at?' · '+p.at:'');
+// A szövegben lévő telefonszám koppintásra hívható
+const tel=t=>esc(t).replace(/\+36(?: ?\d){8,9}/g,m=>`<a href="tel:${m.replace(/ /g,'')}" style="white-space:nowrap">${m}</a>`);
 function card(p){const i=L.indexOf(lang),u=UI[lang],n=Array.isArray(p.n)?p.n[i]:p.n;
-  return `<article><h3>${esc(n)}${p.fav?`<span class="fav">${u.fav}</span>`:''}</h3>${p.p?`<p class="town">${esc(p.p)}</p>`:''}<p>${esc(p.x[i])}</p>${p.s?`<p class="when">${esc(when(p))}</p>`:''}${p.w?`<p class="when">${esc(p.w[i])}</p>`:''}${p.d?`<p class="dog">${u.dog}${esc(p.d[i])}</p>`:''}${p.c!='info'||p.m?`<div class="act"><a href="https://www.google.com/maps/search/?api=1&query=${q(p)}" target="_blank" rel="noopener">${u.map}</a>${p.u?`<a href="https://${esc(p.u)}" target="_blank" rel="noopener">${u.web}</a>`:''}${p.src?`<a href="${esc(p.src)}" target="_blank" rel="noopener">${u.src}</a>`:''}${p.law?`<a href="https://njt.jog.gov.hu/jogszabaly/2022-4-SP-5Y3657" target="_blank" rel="noopener">${['Önkormányzati rendelet','Council rules (in Hungarian)','Gemeindeverordnung (ungarisch)'][i]}</a>`:''}</div>`:''}</article>`}
+  return `<article><h3>${esc(n)}${p.fav?`<span class="fav">${u.fav}</span>`:''}</h3>${p.p?`<p class="town">${esc(p.p)}</p>`:''}<p>${tel(p.x[i])}</p>${p.s?`<p class="when">${esc(when(p))}</p>`:''}${p.w?`<p class="when">${tel(p.w[i])}</p>`:''}${p.d?`<p class="dog">${u.dog}${esc(p.d[i])}</p>`:''}${p.c!='info'||p.m?`<div class="act"><a href="https://www.google.com/maps/search/?api=1&query=${q(p)}" target="_blank" rel="noopener">${u.map}</a>${p.u?`<a href="https://${esc(p.u)}" target="_blank" rel="noopener">${u.web}</a>`:''}${p.src?`<a href="${esc(p.src)}" target="_blank" rel="noopener">${u.src}</a>`:''}${p.law?`<a href="https://njt.jog.gov.hu/jogszabaly/2022-4-SP-5Y3657" target="_blank" rel="noopener">${['Önkormányzati rendelet','Council rules (in Hungarian)','Gemeindeverordnung (ungarisch)'][i]}</a>`:''}</div>`:''}</article>`}
 let allNow=false,canAsk=false,picked=null,turn=0;const KEY=new URLSearchParams(location.search).get('proba');
 function draw(){const u=UI[lang],r=picked&&!on.size?picked:find();
   let cats=[...new Set(r.map(p=>p.c))];if(!query.trim())cats=Object.keys(u.cat).filter(c=>cats.includes(c));
@@ -162,7 +164,7 @@ async function ask(q){const u=UI[lang],l=lang,me=(quiet(),turn);
   try{const r=await fetch(API+'/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q,lang:l,key:KEY||undefined}),signal:c.signal}),j=await r.json();if(r.ok)a=j;else if(j.error=='limit')e='limit'}catch{}finally{clearTimeout(t)}
   if(me!=turn)return;
   if(!a){$('ansT').textContent=u.err[e];return}
-  $('ansT').textContent=a.answer;
+  $('ansT').innerHTML=tel(a.answer);
   if(a.sources?.length)$('ansS').innerHTML=esc(u.srcs)+a.sources.filter(s=>/^https:\/\//.test(s.url)).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join('');
   const cards=[...(a.events||[]).map(toCard),...(a.places||[]).map(spa)];
   if(cards.length)picked=cards;draw()}
